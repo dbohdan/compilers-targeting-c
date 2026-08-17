@@ -481,6 +481,16 @@ export const database = [
         }
     },
     {
+        "name":             "Jik",
+        "source_languages": "Jik",
+        "target_languages": "C",
+        "notes":            "A readable, statically typed language that compiles to C and manages memory with regions.",
+        "links": {
+            "web":          "https://jik-lang.org/",
+            "repo":         "https://github.com/jik-lang/jik/"
+        }
+    },
+    {
         "name":             "Kit",
         "source_languages": "Kit",
         "target_languages": "C",
