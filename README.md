@@ -48,6 +48,7 @@ The following is a list of open source compilers that can generate C (or in some
 | [Idris](http://www.idris-lang.org/) | Idris | C | A pure functional programming language with dependent types. | [web](http://www.idris-lang.org/) |
 | [Ivory](http://ivorylang.org/) | Ivory | C | A Haskell eDSL for safe systems programming. | [web](http://ivorylang.org/) |
 | [jhc](http://repetae.net/computer/jhc/) | Haskell 98 | C | The resulting code doesn't use a garbage collector. | [web](http://repetae.net/computer/jhc/) |
+| [Jik](https://jik-lang.org/) | Jik | C | A readable, statically typed language that compiles to C and manages memory with regions. | [web](https://jik-lang.org/) [repo](https://github.com/jik-lang/jik/) |
 | [Kit](https://www.kitlang.org/) | Kit | C | A statically typed procedural language with manual MM, traits, pattern matching, and metaprogramming designed with game development in mind. | [web](https://www.kitlang.org/) |
 | [Language84](http://norstrulde.org/language84/) | Language84 | C |  | [web](http://norstrulde.org/language84/) |
 | [m](https://mlang.dev/) | m | C, WebAssembly | It targets webassembly but actually it compiles to C and then requires to trigger manually clang to get webassembly | [web](https://mlang.dev/) [repo](https://github.com/ligangwang/m) |
