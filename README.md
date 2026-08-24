@@ -85,6 +85,7 @@ The following is a list of open source compilers that can generate C (or in some
 | [Sather](http://www.gnu.org/software/sather/) | Sather | C |  | [web](http://www.gnu.org/software/sather/) |
 | [Scheme-to-C](https://github.com/akeep/scheme-to-c) | Scheme | C | Example nanopass compiler | [repo](https://github.com/akeep/scheme-to-c) |
 | [Seed7](http://seed7.sourceforge.net/) | Seed7 | C |  | [web](http://seed7.sourceforge.net/) |
+| [SEMAPRAX](https://wavect.io/semaprax/) | SEMAPRAX | C | Experimental agent-native systems language with a deterministic C11/Clang backend. v0.2 is pre-alpha research software, not production-ready. | [web](https://wavect.io/semaprax/) [repo](https://github.com/wavect/semaprax) |
 | [Shedskin](https://github.com/shedskin/shedskin) | Python | C++ |  | [repo](https://github.com/shedskin/shedskin) |
 | [SLua](https://github.com/Neopallium/slua) | Lua | C |  | [repo](https://github.com/Neopallium/slua) |
 | [SystemTap](http://sourceware.org/systemtap/) | SystemTap | C | SystemTap scripting language compiles kernel modules for monitoring Linux systems. | [web](http://sourceware.org/systemtap/) |
